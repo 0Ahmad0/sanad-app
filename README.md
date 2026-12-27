@@ -5,8 +5,8 @@
 <br><br>
 
 <p dir="rtl">
-<a href="https://github.com/0Ahmad0/sanad-app/releases/latest/download/sanad-new.apk"><img src="assets/download-new.webp" alt="تحميل نسخة الجوالات الحديثة" width="340"></a>
-<a href="https://github.com/0Ahmad0/sanad-app/releases/latest/download/sanad-old.apk"><img src="assets/download-old.webp" alt="تحميل نسخة الجوالات القديمة" width="340"></a>
+<a href="https://github.com/0Ahmad0/sanad-app/releases/download/v2.0.2/sanad-2.0.2.apk"><img src="assets/download-new.webp" alt="تحميل نسخة الجوالات الحديثة" width="340"></a>
+<a href="https://github.com/0Ahmad0/sanad-app/releases/download/v2.0.2/sanad-2.0.2-old-phones.apk"><img src="assets/download-old.webp" alt="تحميل نسخة الجوالات القديمة" width="340"></a>
 </p>
 
 [كل الإصدارات](https://github.com/0Ahmad0/sanad-app/releases)
@@ -29,8 +29,8 @@
 
 | جوالك | النسخة | الملف |
 |---|---|---|
-| حديث، أو لست متأكداً (ابدأ بها) | **الحديثة** `64-bit` | `sanad-new.apk` |
-| قديم (غالباً قبل 2017)، أو ظهرت رسالة «لم يتم تثبيت التطبيق» | **القديمة** `32-bit` | `sanad-old.apk` |
+| حديث، أو لست متأكداً (ابدأ بها) | **الحديثة** `64-bit` | `sanad-2.0.2.apk` |
+| قديم (غالباً قبل 2017)، أو ظهرت رسالة «لم يتم تثبيت التطبيق» | **القديمة** `32-bit` | `sanad-2.0.2-old-phones.apk` |
 
 ## طريقة التثبيت
 
